@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/f2a05fdce45c410fada2790f9f76a5b3/artifacts
+end_time: 1773369848449
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: f2a05fdce45c410fada2790f9f76a5b3
+run_name: XGBoost_AMZN
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369845804
+status: 3
+tags: []
+user_id: avakash

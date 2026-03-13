@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/5bf5f0360dbc470f941b3c58f264903c/artifacts
+end_time: 1773369848701
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 5bf5f0360dbc470f941b3c58f264903c
+run_name: Prophet_AMZN
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369848454
+status: 3
+tags: []
+user_id: avakash

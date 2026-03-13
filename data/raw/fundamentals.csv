@@ -1,0 +1,9 @@
+ticker,company_name,sector,industry,market_cap,pe_ratio,eps,beta,dividend_yield,week52_high,week52_low,avg_volume,fetched_at
+AAPL,Apple Inc.,Technology,Consumer Electronics,3759141289984,32.374683,7.9,1.116,0.4,288.62,169.21,48148690,2026-03-13T08:11:24.967726
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2986775150592,25.131956,15.99,1.108,0.9,555.45,344.79,33894110,2026-03-13T08:11:29.995616
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,3672044208128,28.10648,10.8,1.112,0.27,349.0,140.53,33612833,2026-03-13T08:11:30.763711
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,1482248159232,372.65097,1.06,1.926,,498.83,214.25,64950101,2026-03-13T08:11:31.436950
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,2249287794688,29.223152,7.17,1.42,,258.6,161.38,49192965,2026-03-13T08:11:32.133530
+NVDA,NVIDIA Corporation,Technology,Semiconductors,4451217702912,37.451942,4.89,2.375,0.02,212.19,86.62,175525501,2026-03-13T08:11:32.782938
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,1614311718912,27.145044,23.51,1.279,0.32,796.25,479.8,15080891,2026-03-13T08:11:33.387050
+NFLX,"Netflix, Inc.",Communication Services,Entertainment,400052584448,37.27668,2.53,1.714,,134.115,75.01,49057325,2026-03-13T08:11:34.021815

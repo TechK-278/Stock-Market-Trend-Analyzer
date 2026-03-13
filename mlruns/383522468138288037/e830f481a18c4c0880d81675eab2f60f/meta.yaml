@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/e830f481a18c4c0880d81675eab2f60f/artifacts
+end_time: 1773244005628
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: e830f481a18c4c0880d81675eab2f60f
+run_name: XGBoost_AAPL
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773244002764
+status: 3
+tags: []
+user_id: avakash

@@ -1,0 +1,10 @@
+artifact_location: /home/avakash/aa/mlruns/383522468138288037/models/m-936feb6869c8430384e1af466926741f/artifacts
+creation_timestamp: 1773232240707
+experiment_id: '383522468138288037'
+last_updated_timestamp: 1773232245038
+model_id: m-936feb6869c8430384e1af466926741f
+model_type: null
+name: lstm_model
+source_run_id: 03cc5b18540c477aaa2b79dc38228938
+status: 2
+status_message: null

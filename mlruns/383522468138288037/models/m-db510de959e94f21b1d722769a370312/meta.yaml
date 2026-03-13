@@ -1,0 +1,10 @@
+artifact_location: /home/avakash/aa/mlruns/383522468138288037/models/m-db510de959e94f21b1d722769a370312/artifacts
+creation_timestamp: 1773369826572
+experiment_id: '383522468138288037'
+last_updated_timestamp: 1773369829806
+model_id: m-db510de959e94f21b1d722769a370312
+model_type: null
+name: random_forest_model
+source_run_id: e08c73301ec541be913491e7ff87dea2
+status: 2
+status_message: null

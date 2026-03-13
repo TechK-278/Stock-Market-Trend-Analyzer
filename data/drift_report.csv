@@ -1,0 +1,41 @@
+ticker,feature,ref_mean,curr_mean,z_score,status
+AAPL,close,212.996,265.3848,3.449,DRIFT DETECTED ⚠️
+AAPL,rsi_14,55.7437,51.876,0.301,Stable ✅
+AAPL,volatility_20,0.3313,0.2122,0.582,Stable ✅
+AAPL,volume_ratio,0.9878,0.9608,0.071,Stable ✅
+AAPL,avg_sentiment,0.0,-0.004,403534.483,DRIFT DETECTED ⚠️
+AMZN,close,213.9249,226.2836,0.722,Stable ✅
+AMZN,rsi_14,57.5797,47.6627,0.875,Stable ✅
+AMZN,volatility_20,0.3523,0.3031,0.318,Stable ✅
+AMZN,volume_ratio,0.9762,1.0047,0.067,Stable ✅
+AMZN,avg_sentiment,0.0,0.0083,834159.483,DRIFT DETECTED ⚠️
+GOOGL,close,186.618,297.9831,3.961,DRIFT DETECTED ⚠️
+GOOGL,rsi_14,65.4178,56.1955,0.659,Stable ✅
+GOOGL,volatility_20,0.3181,0.2607,0.537,Stable ✅
+GOOGL,volume_ratio,0.9864,0.9908,0.01,Stable ✅
+GOOGL,avg_sentiment,0.0,0.0031,311020.115,DRIFT DETECTED ⚠️
+META,close,687.1185,664.7924,0.284,Stable ✅
+META,rsi_14,58.2245,45.0886,0.889,Stable ✅
+META,volatility_20,0.3816,0.3234,0.31,Stable ✅
+META,volume_ratio,0.9431,1.0155,0.193,Stable ✅
+META,avg_sentiment,0.0,0.0033,329267.241,DRIFT DETECTED ⚠️
+MSFT,close,474.8423,470.3734,0.101,Stable ✅
+MSFT,rsi_14,63.3373,44.3658,1.096,Stable ✅
+MSFT,volatility_20,0.2245,0.2436,0.149,Stable ✅
+MSFT,volume_ratio,0.9706,1.0474,0.219,Stable ✅
+MSFT,avg_sentiment,0.0,0.0008,75244.253,DRIFT DETECTED ⚠️
+NFLX,close,119.1923,99.4964,2.466,DRIFT DETECTED ⚠️
+NFLX,rsi_14,58.3934,39.1835,1.21,Stable ✅
+NFLX,volatility_20,0.2895,0.3281,0.376,Stable ✅
+NFLX,volume_ratio,0.9667,1.0604,0.247,Stable ✅
+NFLX,avg_sentiment,0.0,0.0083,831609.195,DRIFT DETECTED ⚠️
+NVDA,close,152.2236,185.7054,1.287,Stable ✅
+NVDA,rsi_14,62.7658,51.8093,0.708,Stable ✅
+NVDA,volatility_20,0.3937,0.3585,0.158,Stable ✅
+NVDA,volume_ratio,0.9504,1.0028,0.212,Stable ✅
+NVDA,avg_sentiment,0.0,0.0046,455043.103,DRIFT DETECTED ⚠️
+TSLA,close,324.6924,433.7352,2.658,DRIFT DETECTED ⚠️
+TSLA,rsi_14,57.5425,49.932,0.524,Stable ✅
+TSLA,volatility_20,0.6307,0.4344,0.83,Stable ✅
+TSLA,volume_ratio,0.9624,0.9605,0.006,Stable ✅
+TSLA,avg_sentiment,0.0,-0.0029,291182.266,DRIFT DETECTED ⚠️

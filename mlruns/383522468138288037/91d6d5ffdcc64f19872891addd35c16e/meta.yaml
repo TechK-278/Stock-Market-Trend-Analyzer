@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/91d6d5ffdcc64f19872891addd35c16e/artifacts
+end_time: 1773369837955
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 91d6d5ffdcc64f19872891addd35c16e
+run_name: Prophet_GOOGL
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369837778
+status: 3
+tags: []
+user_id: avakash

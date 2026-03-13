@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/2471c447bae843cb976d4bf56a01744a/artifacts
+end_time: 1773234147313
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 2471c447bae843cb976d4bf56a01744a
+run_name: LSTM_AAPL
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773234142382
+status: 3
+tags: []
+user_id: avakash

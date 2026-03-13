@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/593e7192b9c547b1b4c4c43a773bb54e/artifacts
+end_time: 1773369854052
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 593e7192b9c547b1b4c4c43a773bb54e
+run_name: Prophet_NVDA
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369853884
+status: 3
+tags: []
+user_id: avakash

@@ -1,0 +1,16 @@
+creation_timestamp: 1773232033201
+current_stage: Staging
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1773232033208
+model_id: m-c2121d2f458a40c4ab5aa38ab0f83343
+name: StockAnalyzer_RandomForest
+run_id: 06abd02f6b1c4add89d3f8e939121a51
+run_link: null
+source: models:/m-c2121d2f458a40c4ab5aa38ab0f83343
+status: READY
+status_message: null
+storage_location: /home/avakash/aa/mlruns/383522468138288037/models/m-c2121d2f458a40c4ab5aa38ab0f83343/artifacts
+user_id: null
+version: 1
+workspace: default

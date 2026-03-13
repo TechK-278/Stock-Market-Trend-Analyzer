@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AXIOM — Stock Intelligence Platform</title>
+<link rel="stylesheet" href="css/main.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ═══════════════════════ SIDEBAR ══════════════════════════════ -->
+<nav class="sidebar">
+  <div class="logo" title="AXIOM">A</div>
+
+  <div class="nav-item active" data-page="dashboard">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+      <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+    </svg>
+    <div class="nav-tooltip">Dashboard</div>
+  </div>
+
+  <div class="nav-item" data-page="compare">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+    </svg>
+    <div class="nav-tooltip">Compare</div>
+  </div>
+
+  <div class="nav-item" data-page="forecast">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/>
+      <line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/>
+    </svg>
+    <div class="nav-tooltip">Forecast</div>
+  </div>
+
+  <div class="nav-item" data-page="chat">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </svg>
+    <div class="nav-tooltip">AI Analyst</div>
+  </div>
+
+  <div class="nav-item" data-page="mlops">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="12" cy="12" r="3"/>
+      <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+    </svg>
+    <div class="nav-tooltip">MLOps</div>
+  </div>
+
+  <!-- Bottom: theme + api status -->
+  <div class="sidebar-bottom">
+    <div class="theme-btn" id="theme-btn" title="Toggle theme">☀️</div>
+    <div style="width:36px;height:36px;border-radius:50%;background:var(--bg3);
+      border:1px solid var(--border2);display:flex;align-items:center;justify-content:center">
+      <div class="dot dot-green" id="api-status-dot"></div>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════ MAIN ═════════════════════════════════ -->
+<div class="main">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar-brand">AX<span>IO</span>M</div>
+
+    <!-- Live ticker strip -->
+    <div class="ticker-strip">
+      <div class="ticker-track">
+        <!-- Populated by app.js -->
+        <div class="ticker-item"><span class="ticker-sym">AAPL</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">MSFT</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">NVDA</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">TSLA</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">GOOGL</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">AMZN</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">META</span><span class="ticker-price">—</span></div>
+        <div class="ticker-item"><span class="ticker-sym">NFLX</span><span class="ticker-price">—</span></div>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="topbar-right">
+      <div class="api-status">
+        <span id="api-status-text" style="color:var(--muted)">CONNECTING...</span>
+        <span id="api-records" style="color:var(--muted)"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ PAGE CONTAINERS ══════════════════════════════════════ -->
+  <div id="page-dashboard" class="page active"></div>
+  <div id="page-compare"   class="page"></div>
+  <div id="page-forecast"  class="page"></div>
+  <div id="page-chat"      class="page"></div>
+  <div id="page-mlops"     class="page"></div>
+
+</div><!-- /main -->
+
+<!-- Boot -->
+<script type="module">
+  import { boot } from './js/app.js';
+  boot();
+</script>
+
+</body>
+</html>

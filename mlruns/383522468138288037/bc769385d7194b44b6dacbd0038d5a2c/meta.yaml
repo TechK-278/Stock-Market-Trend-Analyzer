@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/bc769385d7194b44b6dacbd0038d5a2c/artifacts
+end_time: 1773369869772
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: bc769385d7194b44b6dacbd0038d5a2c
+run_name: Prophet_AAPL
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369869572
+status: 3
+tags: []
+user_id: avakash

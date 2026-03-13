@@ -1,0 +1,10 @@
+artifact_location: /home/avakash/aa/mlruns/383522468138288037/models/m-fb4155d2185e40338129489c05afb196/artifacts
+creation_timestamp: 1773369856887
+experiment_id: '383522468138288037'
+last_updated_timestamp: 1773369859164
+model_id: m-fb4155d2185e40338129489c05afb196
+model_type: null
+name: xgboost_model
+source_run_id: 85fbf5b746384185b3275a1b10346241
+status: 2
+status_message: null

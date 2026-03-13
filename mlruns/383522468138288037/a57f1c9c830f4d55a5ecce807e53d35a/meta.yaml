@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/a57f1c9c830f4d55a5ecce807e53d35a/artifacts
+end_time: 1773369813154
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: a57f1c9c830f4d55a5ecce807e53d35a
+run_name: RandomForest_AAPL
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369809111
+status: 3
+tags: []
+user_id: avakash

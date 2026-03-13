@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/5df3866360a34b37bc6f5afba0056477/artifacts
+end_time: 1773369861622
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 5df3866360a34b37bc6f5afba0056477
+run_name: RandomForest_NFLX
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369859351
+status: 3
+tags: []
+user_id: avakash

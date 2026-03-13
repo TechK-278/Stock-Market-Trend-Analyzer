@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/221f8ea75955405085c106e749914209/artifacts
+end_time: 1773369875440
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 221f8ea75955405085c106e749914209
+run_name: XGBoost_MSFT
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369872631
+status: 3
+tags: []
+user_id: avakash

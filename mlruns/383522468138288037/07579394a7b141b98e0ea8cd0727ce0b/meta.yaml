@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/07579394a7b141b98e0ea8cd0727ce0b/artifacts
+end_time: 1773369875625
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 07579394a7b141b98e0ea8cd0727ce0b
+run_name: Prophet_MSFT
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369875445
+status: 3
+tags: []
+user_id: avakash

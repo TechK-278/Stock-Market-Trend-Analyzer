@@ -1,0 +1,16 @@
+creation_timestamp: 1773392105744
+current_stage: Staging
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1773392105779
+model_id: m-5b13c043b87143b8b12f3c3ef7d50f88
+name: StockAnalyzer_XGBoost
+run_id: 93a194e1432a4115bd21fa9acb3e632f
+run_link: null
+source: models:/m-5b13c043b87143b8b12f3c3ef7d50f88
+status: READY
+status_message: null
+storage_location: /home/avakash/aa/mlruns/383522468138288037/models/m-5b13c043b87143b8b12f3c3ef7d50f88/artifacts
+user_id: null
+version: 6
+workspace: default

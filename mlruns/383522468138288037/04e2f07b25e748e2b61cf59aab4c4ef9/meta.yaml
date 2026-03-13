@@ -1,0 +1,14 @@
+artifact_uri: /home/avakash/aa/mlruns/383522468138288037/04e2f07b25e748e2b61cf59aab4c4ef9/artifacts
+end_time: 1773369894246
+entry_point_name: ''
+experiment_id: '383522468138288037'
+lifecycle_stage: active
+run_id: 04e2f07b25e748e2b61cf59aab4c4ef9
+run_name: RandomForest_NVDA
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773369891848
+status: 3
+tags: []
+user_id: avakash

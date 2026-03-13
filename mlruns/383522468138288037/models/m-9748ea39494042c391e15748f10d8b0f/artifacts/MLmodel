@@ -1,0 +1,23 @@
+artifact_path: /home/avakash/aa/mlruns/383522468138288037/models/m-9748ea39494042c391e15748f10d8b0f/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.10.19
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.10.0+cu128
+mlflow_version: 3.10.0
+model_id: m-9748ea39494042c391e15748f10d8b0f
+model_size_bytes: 252319
+model_uuid: m-9748ea39494042c391e15748f10d8b0f
+prompts: null
+run_id: f41d932fd2a44da7b29a4ce0fa5c71bf
+utc_time_created: '2026-03-11 15:46:48.554245'
