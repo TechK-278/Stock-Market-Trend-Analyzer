@@ -1,4 +1,7 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
+from pathlib import Path
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import List, Optional
@@ -245,9 +248,12 @@ def chat_with_analyst(req: ChatRequest):
 
         sources = list(set(d["ticker"] for d in top_docs))
 
+        ollama_url = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
+        ollama_model = os.environ.get("OLLAMA_MODEL", "llama3")
+
         llm = LLM(
-            model="phi3",
-            base_url="http://stock-ollama:11434",
+            model=ollama_model,
+            base_url=ollama_url,
             temperature=0.1,
             num_predict=512
         )
@@ -317,3 +323,14 @@ def compare_stocks(req: CompareRequest):
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+
+# ---------------- SERVE FRONTEND ----------------
+
+FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
+
+@app.get("/")
+def serve_index():
+    return FileResponse(FRONTEND_DIR / "index.html")
+
+app.mount("/", StaticFiles(directory=str(FRONTEND_DIR)), name="frontend")
